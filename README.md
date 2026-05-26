@@ -1,5 +1,5 @@
 # stock-market-simulator-with-bots
-An interactive Stock Market Simulation GUI in Java featuring real-time data visualization and automated algorithmic trading bots powered by the Observer and Strategy design patterns.
+A desktop-based stock market simulation platform built in Java. This application allows users to dynamically add companies, track historical market data, visualize price fluctuations in real-time, and deploy automated trading bots with customizable algorithmic strategies.
 
 ![Application Preview](assets/screenshot.png)
 
